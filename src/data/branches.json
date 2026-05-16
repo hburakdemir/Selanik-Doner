@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Selanik Döner - Merkez Şube",
+    "label": "Ana Şube",
+    "labelColor": "#C8961E",
+    "address": "Kızılay Mah. Atatürk Bulvarı No:42, Çankaya / Ankara",
+    "phone": "+90 312 123 45 67",
+    "hours": "09:00 - 23:00",
+    "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80",
+    "mapsUrl": "https://maps.google.com",
+    "features": ["Oturma Alanı", "Paket Servis", "Online Sipariş"]
+  },
+  {
+    "id": 2,
+    "name": "Selanik Döner - Ulus Şubesi",
+    "label": "Şube",
+    "labelColor": "#8B1A1A",
+    "address": "Ulus Mah. Hisarpark Cad. No:18, Altındağ / Ankara",
+    "phone": "+90 312 234 56 78",
+    "hours": "10:00 - 22:00",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80",
+    "mapsUrl": "https://maps.google.com",
+    "features": ["Paket Servis", "Online Sipariş"]
+  },
+  {
+    "id": 3,
+    "name": "Selanik Döner - Çayyolu Şubesi",
+    "label": "Şube",
+    "labelColor": "#8B1A1A",
+    "address": "Çayyolu Mah. Konut Kav. No:7, Yenimahalle / Ankara",
+    "phone": "+90 312 345 67 89",
+    "hours": "11:00 - 22:30",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+    "mapsUrl": "https://maps.google.com",
+    "features": ["Oturma Alanı", "Paket Servis", "Drive-Through"]
+  },
+  {
+    "id": 4,
+    "name": "Selanik Döner - Batıkent Şubesi",
+    "label": "Şube",
+    "labelColor": "#8B1A1A",
+    "address": "Batıkent Mah. 890. Sok. No:3, Yenimahalle / Ankara",
+    "phone": "+90 312 456 78 90",
+    "hours": "10:00 - 22:00",
+    "image": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=80",
+    "mapsUrl": "https://maps.google.com",
+    "features": ["Paket Servis", "Online Sipariş", "Oturma Alanı"]
+  }
+]

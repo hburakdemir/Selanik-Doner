@@ -1,0 +1,81 @@
+{
+  "gallery": [
+    { "id": 1, "src": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&q=70", "alt": "Et Dürüm", "category": "Yemek" },
+    { "id": 2, "src": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&q=70", "alt": "Restoran İç Mekan", "category": "Mekan" },
+    { "id": 3, "src": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=70", "alt": "Döner Porsiyon", "category": "Yemek" },
+    { "id": 4, "src": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=70", "alt": "Restoran Atmosfer", "category": "Mekan" },
+    { "id": 5, "src": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=70", "alt": "Karışık Dürüm", "category": "Yemek" },
+    { "id": 6, "src": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&q=70", "alt": "Şube Görünüm", "category": "Mekan" },
+    { "id": 7, "src": "https://images.unsplash.com/photo-1561043433-aaf687c4cf04?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1561043433-aaf687c4cf04?w=400&q=70", "alt": "Özel Döner", "category": "Yemek" },
+    { "id": 8, "src": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=400&q=70", "alt": "Restoran Gece", "category": "Mekan" },
+    { "id": 9, "src": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400&q=70", "alt": "Ekmek Arası", "category": "Yemek" },
+    { "id": 10, "src": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&q=70", "alt": "Patates Kızartması", "category": "Yan Ürün" },
+    { "id": 11, "src": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&q=70", "alt": "Közlenmiş Biber", "category": "Yan Ürün" },
+    { "id": 12, "src": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=800&q=80", "thumb": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=400&q=70", "alt": "Tavuk Dürüm", "category": "Yemek" }
+  ],
+  "about": {
+    "heroImage": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&q=80",
+    "historyImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80",
+    "title": "Selanik Döner Hakkında",
+    "subtitle": "1987'den Beri Geleneksel Lezzetin Adresi",
+    "description": "Selanik Döner, 1987 yılında Ankara'nın kalbinde, küçük bir rüyanın ve büyük bir tutkunun ürünü olarak kapılarını açtı. Kurucumuz Hüseyin Usta, Selanik'ten getirdiği gizli baharat tarifleri ve yüzyıllık döner geleneğini Türkiye'ye taşıdı.",
+    "story": "Yıllar içinde, nesilden nesile aktarılan bu gizli tarif, Ankara'nın en sevilen döner restoranlarından biri olarak bizi tanınır kıldı. Bugün 4 şubemizle, her gün yüzlerce müşterimize aynı kalite ve lezzeti sunmaya devam ediyoruz.",
+    "values": [
+      { "icon": "🥩", "title": "Taze Et", "desc": "Her gün taze, özenle seçilmiş dana eti kullanıyoruz." },
+      { "icon": "🌿", "title": "Doğal Malzeme", "desc": "Hiçbir katkı maddesi kullanmadan, saf ve doğal lezzetler." },
+      { "icon": "👨‍🍳", "title": "Usta Eller", "desc": "35 yıllık tecrübeye sahip ustalarımız her tabağı özenle hazırlar." },
+      { "icon": "❤️", "title": "Sevgi ve Tutku", "desc": "Her biri seve seve hazırlanan yemeklerimiz kalbimizin ürünüdür." }
+    ],
+    "stats": [
+      { "value": "37+", "label": "Yıllık Deneyim" },
+      { "value": "4", "label": "Şube" },
+      { "value": "500+", "label": "Günlük Müşteri" },
+      { "value": "1987", "label": "Kuruluş Yılı" }
+    ]
+  },
+  "contact": {
+    "phone": "+90 312 123 45 67",
+    "email": "info@selanikdoner.com.tr",
+    "address": "Kızılay Mah. Atatürk Bulvarı No:42, Çankaya / Ankara",
+    "hours": [
+      { "days": "Pazartesi - Cuma", "time": "09:00 - 23:00" },
+      { "days": "Cumartesi", "time": "09:00 - 24:00" },
+      { "days": "Pazar", "time": "10:00 - 22:00" }
+    ],
+    "social": [
+      { "name": "Instagram", "url": "#", "icon": "instagram" },
+      { "name": "Facebook", "url": "#", "icon": "facebook" },
+      { "name": "Twitter", "url": "#", "icon": "twitter" }
+    ],
+    "mapsEmbed": "https://maps.google.com/maps?vet=10CAAQoqAOahcKEwiY8pDOxr2UAxUAAAAAHQAAAAAQCA..i&client=firefox-b-d&pvq=Cg0vZy8xMXkzcHkyMHFKDnNlbGFuaWsgZMO2bmVyEAIYAw&lqi=Cg5zZWxhbmlrIGTDtm5lckjUhcTejr2AgAhaIBAAEAEYABgBIg5zZWxhbmlrIGTDtm5lcioGCAIQABABkgEWZG9uZXJfa2ViYWJfcmVzdGF1cmFudA&fvr=1&cs=1&um=1&ie=UTF-8&fb=1&gl=tr&sa=X&ftid=0x14d345a1a1a5cfab:0xfd2529051e8a189d&output=embed"
+  },
+  "hero": {
+    "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1800&q=90",
+    "phone": "+90 312 123 45 67",
+    "tagline": "Hemen Sipariş Ver",
+    "title": "Selanik Döner",
+    "subtitle": "1987'den Beri Geleneksel Lezzet"
+  },
+  "nav": [
+    { "label": "Anasayfa", "path": "/" },
+    { "label": "Hakkımızda", "path": "/about" },
+    { "label": "Menü", "path": "/menu" },
+    { "label": "Şubeler", "path": "/branches" },
+    { "label": "İletişim", "path": "/contact" }
+  ],
+  "floatingElements": [
+    { "id": 1, "emoji": "🥙", "label": "Döner", "x": 15, "y": 20, "speed": 0.03, "size": 70 },
+    { "id": 2, "emoji": "🧅", "label": "Soğan", "x": 75, "y": 15, "speed": 0.05, "size": 55 },
+    { "id": 3, "emoji": "🍅", "label": "Domates", "x": 85, "y": 55, "speed": 0.04, "size": 60 },
+    { "id": 4, "emoji": "🥬", "label": "Marul", "x": 10, "y": 65, "speed": 0.06, "size": 50 },
+    { "id": 5, "emoji": "🍟", "label": "Patates", "x": 60, "y": 80, "speed": 0.03, "size": 65 },
+    { "id": 6, "emoji": "🥛", "label": "Ayran", "x": 30, "y": 85, "speed": 0.05, "size": 55 },
+    { "id": 7, "emoji": "🫓", "label": "Lavaş", "x": 45, "y": 10, "speed": 0.04, "size": 60 },
+    { "id": 8, "emoji": "🥩", "label": "Et", "x": 20, "y": 40, "speed": 0.06, "size": 65 },
+    { "id": 9, "emoji": "🫙", "label": "Sos", "x": 70, "y": 40, "speed": 0.035, "size": 50 },
+    { "id": 10, "emoji": "🌶️", "label": "Biber", "x": 55, "y": 60, "speed": 0.05, "size": 55 },
+    { "id": 11, "label": "Yemeksepeti", "type": "logo", "logo": "YS", "bg": "#FF6000", "x": 82, "y": 75, "speed": 0.04, "size": 58 },
+    { "id": 12, "label": "Getir", "type": "logo", "logo": "G", "bg": "#5D3EBC", "x": 5, "y": 10, "speed": 0.03, "size": 55 },
+    { "id": 13, "label": "Trendyol", "type": "logo", "logo": "TY", "bg": "#F27A1A", "x": 38, "y": 35, "speed": 0.05, "size": 52 }
+  ]
+}
